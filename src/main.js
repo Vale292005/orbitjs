@@ -72,8 +72,8 @@ function animate(){
         }
 
         if(p.moon){
-            const moonx=planetx+p.moon.orbitRadius*Math.cos(p.angle);
-            const moony=planety+p.moon.orbitRadius*Math.sin(p.angle);
+            const moonx=planetx+p.moon.orbitRadius*Math.cos(p.moon.angle);
+            const moony=planety+p.moon.orbitRadius*Math.sin(p.moon.angle);
             ctx.beginPath();
             ctx.arc(moonx,moony,p.moon.radius,0,Math.PI*2);
             ctx.shadowBlur=5;
